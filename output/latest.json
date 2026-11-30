@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-11-29T15:57",
-  "run_label": "29/11/2026",
+  "generated_at": "2026-11-30T19:52",
+  "run_label": "30/11/2026",
   "leads": [
     {
-      "name": "Massimo Dutti",
-      "sector": "Negozio abbigliamento",
+      "name": "Pesce Pazzo pescheria con cucina",
+      "sector": "Alimentare",
       "city": "6900 Lugano",
-      "address": "Via Nassa 5, 6900 Lugano, Switzerland",
-      "phone": "091 262 20 28",
+      "address": "Quartiere Maghetti, 6900 Lugano, Switzerland",
+      "phone": "091 921 26 03",
       "email": null,
       "employees": null,
-      "description": "Negozio abbigliamento a 6900 Lugano. Rating: 4.3 (99 recensioni).",
-      "subject": "Miglioriamo la presenza online di Massimo Dutti",
-      "body": "Buongiorno,\n\nHo visitato il sito di Massimo Dutti e credo ci siano margini per migliorare la visibilità su Google e aumentare le richieste di contatto.\n\nOffro servizi di ottimizzazione SEO e restyling web per attività come la vostra.\n\nPosso inviarvi un'analisi gratuita?\n\nCordiali saluti"
+      "description": "Alimentare a 6900 Lugano. Rating: 4.6 (358 recensioni).",
+      "subject": "Miglioriamo la presenza online di Pesce Pazzo pescheria con cucina",
+      "body": "Buongiorno,\n\nHo visitato il sito di Pesce Pazzo pescheria con cucina e credo ci siano margini per migliorare la visibilità su Google e aumentare le richieste di contatto.\n\nOffro servizi di ottimizzazione SEO e restyling web per attività come la vostra.\n\nPosso inviarvi un'analisi gratuita?\n\nCordiali saluti"
+    },
+    {
+      "name": "Braceria Elvetica",
+      "sector": "Alimentare",
+      "city": "6900 Lugano",
+      "address": "Quartiere Maghetti, 6900 Lugano, Switzerland",
+      "phone": "091 600 10 00",
+      "email": null,
+      "employees": null,
+      "description": "Alimentare a 6900 Lugano. Rating: 4.5 (878 recensioni).",
+      "subject": "Miglioriamo la presenza online di Braceria Elvetica",
+      "body": "Buongiorno,\n\nHo visitato il sito di Braceria Elvetica e credo ci siano margini per migliorare la visibilità su Google e aumentare le richieste di contatto.\n\nOffro servizi di ottimizzazione SEO e restyling web per attività come la vostra.\n\nPosso inviarvi un'analisi gratuita?\n\nCordiali saluti"
     }
   ]
 }
